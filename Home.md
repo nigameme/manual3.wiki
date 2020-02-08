@@ -56,4 +56,3 @@
 18. [[ワット回収]]
 19. [[IDくじ回収]]
 20. [[卵受取]]
-* [PDFをダウンロード](https://github.com/nigameme/manual2/raw/master/マニュアル.pdf)
