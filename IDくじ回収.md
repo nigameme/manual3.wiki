@@ -14,7 +14,7 @@
 ![](https://i.imgur.com/FasmNGA.jpg)
 ![](https://i.imgur.com/484Hsfi.jpg)
 
-4. ポケモンセンターのボックスの前に立って、自動化装置のボタンを **18回** 押します。
+4. ポケモンセンターのボックスの前に立って、自動化装置のボタンを **19回** 押します。
 ![](https://i.imgur.com/ejwIrYz.jpg)
 
 ## 注意事項
